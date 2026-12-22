@@ -55,6 +55,7 @@ export const business: Business = {
     logo: 'stack',
     cursor: 'blend',
     transition: 'shutter',
+    look: 'bento',
     order: ['problem', 'solution', 'visual', 'features', 'workflow', 'customers', 'aws', 'safeguards', 'mvp', 'team', 'pricing', 'roadmap', 'faq'],
   },
   founders: [
